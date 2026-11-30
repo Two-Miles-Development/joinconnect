@@ -236,7 +236,7 @@ footer .logo{margin-bottom:14px}
 <header class="hero" id="top">
   <div class="mesh m1"></div><div class="mesh m2"></div><div class="mesh m3"></div>
   <div class="wrap">
-    <svg class="badge" viewBox="0 0 150 150" aria-hidden="true"><defs><path id="c" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><circle cx="75" cy="75" r="72" fill="#ffd23f"/><text font-family="Unbounded,sans-serif" font-weight="900" font-size="13" letter-spacing="3" fill="#1b2a3d"><textPath href="#c">FREE ENTRY ✦ SHIBUYA ✦ UMEDA ✦</textPath></text><text x="75" y="86" text-anchor="middle" font-family="Unbounded,sans-serif" font-weight="900" font-size="30" fill="#1b2a3d">¥0</text></svg>
+    <svg class="badge" viewBox="0 0 150 150" aria-hidden="true"><defs><path id="c" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><circle cx="75" cy="75" r="72" fill="#ffd23f"/><text font-family="Unbounded,sans-serif" font-weight="900" font-size="13" letter-spacing="3" fill="#1b2a3d"><textPath href="#c">FREE ENTRY ✦ TOKYO ✦ OSAKA ✦</textPath></text><text x="75" y="86" text-anchor="middle" font-family="Unbounded,sans-serif" font-weight="900" font-size="30" fill="#1b2a3d">¥0</text></svg>
     <span class="live"><i></i>参加受付中 ／ 渋谷 &amp; 梅田</span>
     <p class="ghost" style="margin:0;max-width:none;color:transparent">CHRISTIAN</p>
     <h1>クリスチャン<br><em>専用</em>交流会。</h1>
@@ -562,7 +562,7 @@ footer .logo{margin-bottom:14px}
 
 <script>
 (function(){
-  var ORG=window.CONNECT_ORG="info@twomiles.net"; /* フォーム送信に失敗したときだけ使う予備のメール送信先 */
+  var ORG=window.CONNECT_ORG="ohno@twomiles.net"; /* フォーム送信に失敗したときだけ使う予備のメール送信先 */
   function g(i){return document.getElementById(i)}
   /* Netlify Forms: フォームの内容を送信し、Netlify が通知メールで運営者に届ける */
   function send(form){return fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(form)).toString()}).then(function(r){if(!r.ok)throw r.status})}

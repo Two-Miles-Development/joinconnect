@@ -33,7 +33,7 @@ Each form has `data-netlify="true"`, a hidden `form-name` input and a hidden
 editing forms. A form added later needs the same three things to work.
 
 If sending fails, the page falls back to opening an email to `CONNECT_ORG`
-(`info@twomiles.net`).
+(`ohno@twomiles.net`).
 
 ## Rules
 
