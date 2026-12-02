@@ -41,6 +41,7 @@ If sending fails, the page falls back to opening an email to `CONNECT_ORG`
   Masa checks the preview and merges. Don't push straight to `main`.
 - This site no longer runs inside Claude: don't add `window.claude` / `claude.use`
   code or Claude artifact links. Links: this site https://joinconnect.jp,
-  Paddleout (運営) https://paddleout.life.
+  Two Miles (運営, footer) https://twomiles.net,
+  Paddleout https://paddleout.life.
 - The meetup is for Christians and warmly welcomes non-Christians; no preaching or
   recruiting. Keep that tone in anything you draft.
