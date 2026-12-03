@@ -45,3 +45,9 @@ If sending fails, the page falls back to opening an email to `CONNECT_ORG`
   Paddleout https://paddleout.life.
 - The meetup is for Christians and warmly welcomes non-Christians; no preaching or
   recruiting. Keep that tone in anything you draft.
+
+## Google Analytics
+
+The Google Analytics tag (G-D8TPBYS7ZH, managed by Matt) is the first thing in `<head>` of
+`index.html`. It only runs on joinconnect.jp, so previews are not counted. Keep it at the top
+of `<head>`. A new public page needs the same tag.
