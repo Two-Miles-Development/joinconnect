@@ -51,3 +51,15 @@ If sending fails, the page falls back to opening an email to `CONNECT_ORG`
 The Google Analytics tag (G-D8TPBYS7ZH, managed by Matt) is the first thing in `<head>` of
 `index.html`. It only runs on joinconnect.jp, so previews are not counted. Keep it at the top
 of `<head>`. A new public page needs the same tag.
+
+## Search structured data (JSON-LD)
+
+The `<script type="application/ld+json">` in `<head>` describes the site to Google. It is an
+`Organization` while no meetup has a fixed date. Google requires an exact `startDate` for
+`Event` markup, so don't add an `Event` for a meetup that only has a rough date such as
+「4月下旬を予定」. When a meetup has a fixed date and start time, add one `Event` per meetup
+(in an array next to the `Organization`) with: `name`, `startDate` and `endDate` (ISO 8601
+with `+09:00`), `eventStatus`, `eventAttendanceMode`, `location` (Place with name and
+address), `organizer` (Two Miles, https://twomiles.net), `image`, `description`, and
+`offers` (`price` "0", `priceCurrency` "JPY", `availability` InStock, `url`
+https://joinconnect.jp/#f, `validFrom`). Remove an Event after its date has passed.
